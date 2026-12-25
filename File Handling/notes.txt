@@ -1,0 +1,58 @@
+What is File Handling?
+File handling is the process of creating, reading, writing, updating, and deleting files using a programming language.
+
+Why do we use file handling?
+Suppose you create a Python program that stores student marks.
+
+Without file handling:
+- Data is stored temporarily in variables.
+- When the program terminates, the data is lost.
+
+With file handling:
+- Data can be stored in a .txt, .csv, or .json file.
+- We can retrieve it whenever required.
+
+The main operations:
+Operation	    Function	        Purpose
+Create	        open()	        Create a file
+Read	        read()	        Read complete file
+Read line	    readline()	    Read one line
+Read all lines	readlines()	    Read all lines as a list
+Write	        write()	        Write data to a file
+Append	        write()         with a mode	Add data without deleting existing content
+Close	        close()	        Close the file
+Delete	        os.remove()	    Delete a file
+
+File opening modes:
+These are particularly important for interviews.
+Mode	Meaning
+r	    Read
+w	    Write (overwrites existing content)
+a	    Append (adds content at the end)
+x	    Create a new file; error if it exists
+r+	    Read and write
+w+	    Read and write (overwrites existing content)
+a+	    Read and append
+
+Why use with?
+- Automatically closes the file.
+- Reduces the chance of resource leaks.
+- Makes code cleaner.
+
+Where do we use file handling?
+Field	                Real-world application
+Data Analytics	        Reading CSV and text files
+Machine Learning	    Loading datasets and saving models
+Data Science	        Reading JSON, CSV and log files
+Web Development	        Uploading and downloading files
+Software Development	Storing application logs
+Automation	            Reading and modifying reports
+
+
+Important libraries and file formats:
+Format	        Python library
+TXT	            Built-in open()
+CSV	            csv, pandas
+JSON	        json
+Excel	        pandas, openpyxl
+PDF	            PyPDF2, pypdf
