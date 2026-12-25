@@ -1,6 +1,7 @@
+
 # To create File
 
-"""file = open('data.txt', 'w')        # data.txt is created outside the File Handling folder because Python is using your current working directory (project root) instead of the script's folder.
+"""file = open('data.txt', 'w')        
 file.write('Name : Rahul \n')
 file.write('Marks : 80')
 file.close()"""
@@ -17,15 +18,20 @@ with open(path, "w") as file:
 
 
 # Read a file
-file = open('File Handling/data.txt', 'r')
+file = open(path, 'r')
 data = file.read()
 print(data)
 file.close()
 
 
 # Append data
-file = open('File Handling/data.txt', 'a')
-file.write('\n Welcome to programming!!!')
-data = file.read()
-print(data)
-file.close()
+file1 = open(path, 'a')
+file1.write('\nWelcome to programming!!!')
+file1.close()
+
+
+# Read updated file
+file2 = open(path, 'r')
+data1 = file2.read()
+print(data1)
+file2.close()
